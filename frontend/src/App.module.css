@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0f0f1a;
+  min-height: 100vh;
+}
+
+.Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 60px;
+  min-height: 100vh;
+  background: #0f0f1a;
+}
+
+.Title {
+  font-size: 5rem;
+  font-family: "Changa One", sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  -webkit-text-stroke: 3px #000;
+  color: #eeff00;
+  margin-bottom: 48px;
+  letter-spacing: 2px;
+  text-shadow: 4px 4px 0px rgba(0,0,0,0.4);
+}
+
+.playerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.playerRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 14px 20px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.playerRow:hover {
+  transform: translateX(4px);
+  border-color: #eeff00;
+}
+
+.playerRow.top1 {
+  border-color: #FFD700;
+  background: linear-gradient(90deg, #2a2400 0%, #1a1a2e 100%);
+}
+
+.playerRow.top2 {
+  border-color: #C0C0C0;
+  background: linear-gradient(90deg, #222222 0%, #1a1a2e 100%);
+}
+
+.playerRow.top3 {
+  border-color: #CD7F32;
+  background: linear-gradient(90deg, #261800 0%, #1a1a2e 100%);
+}
+
+.rank {
+  font-family: "Changa One", sans-serif;
+  font-size: 1.2rem;
+  min-width: 36px;
+  text-align: center;
+}
+
+.rankMedal {
+  font-size: 1.4rem;
+}
+
+.playerName {
+  flex: 1;
+  color: #e0e0f0;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.playerPoints {
+  font-family: "Changa One", sans-serif;
+  font-size: 1.1rem;
+  color: #eeff00;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.pointsLabel {
+  font-size: 0.75rem;
+  color: #6060a0;
+  margin-left: 4px;
+  font-family: sans-serif;
+  font-style: normal;
+  font-weight: 400;
+}
